@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Services | Blush & Blooms</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #513541;
+    background:
+    linear-gradient(
+        rgba(255,248,251,0.78),
+        rgba(255,248,251,0.78)
+    ),
+    url("parlour-bg.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Header */
+header {
+    background: rgba(255,255,255,0.95);
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    color: #c45b83;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+header a {
+    text-decoration: none;
+    color: #b64f78;
+    font-weight: bold;
+}
+
+/* Heading */
+.heading {
+    text-align: center;
+    padding: 55px 15px;
+    background: rgba(255,227,238,0.85);
+}
+
+.heading h1 {
+    font-size: 38px;
+    color: #b64f78;
+    margin-bottom: 15px;
+}
+
+.heading p {
+    font-size: 16px;
+}
+
+/* Service Cards */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 55px 8%;
+}
+
+.card {
+    background: rgba(255,255,255,0.96);
+    width: 260px;
+    padding: 15px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(120,60,85,0.18);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(120,60,85,0.25);
+}
+
+.card img {
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+.card h2 {
+    color: #c45b83;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.card p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+    min-height: 75px;
+}
+
+/* Button */
+button {
+    background: #c45b83;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #963b62;
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    background: rgba(182,79,120,0.95);
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    .heading h1 {
+        font-size: 30px;
+    }
+
+    .container {
+        padding: 35px 5%;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 320px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🌸 Blush & Blooms</div>
+    <a href="index.html">← Back to Home</a>
+</header>
+
+<section class="heading">
+    <h1>Our Beauty Services</h1>
+    <p>Discover our professional beauty and care services.</p>
+</section>
+
+<section class="container">
+
+    <!-- Hair Care -->
+    <div class="card">
+        <img src="hair-bg.jpg" alt="Hair Care">
+        <h2>💇 Hair Care</h2>
+        <p>Haircut, Hair Styling, Hair Spa and Hair Treatments.</p>
+        <button onclick="bookService('Hair Care')">Book Now</button>
+    </div>
+
+    <!-- Skin Care -->
+    <div class="card">
+        <img src="skin-bg.jpg" alt="Skin Care">
+        <h2>🌷 Skin Care</h2>
+        <p>Facial, Cleanup, Skin Care and Beauty Treatments.</p>
+        <button onclick="bookService('Skin Care')">Book Now</button>
+    </div>
+
+    <!-- Makeup -->
+    <div class="card">
+        <img src="makeup-bg.jpg" alt="Makeup">
+        <h2>💄 Makeup</h2>
+        <p>Party Makeup, Engagement and Bridal Makeup.</p>
+        <button onclick="bookService('Makeup')">Book Now</button>
+    </div>
+
+    <!-- Nail Care -->
+    <div class="card">
+        <img src="nail-bg.jpg" alt="Nail Care">
+        <h2>💅 Nail Care</h2>
+        <p>Manicure, Pedicure and Creative Nail Art.</p>
+        <button onclick="bookService('Nail Care')">Book Now</button>
+    </div>
+
+</section>
+
+<footer>
+    © 2027 Blush & Blooms. All Rights Reserved.
+</footer>
+
+<script>
+function bookService(service) {
+    window.location.href =
+        "booking.html?service=" + encodeURIComponent(service);
+}
+</script>
+
+</body>
+</html>
